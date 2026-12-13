@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Support – Dutch–English Dictionary</title>
+<meta name="description" content="Help and support for the Dutch–English Dictionary app for iPhone and iPad.">
+<style>
+  :root {
+    --bg: #ffffff;
+    --text: #1d1d1f;
+    --muted: #6e6e73;
+    --accent: #0a66c2;
+    --card: #f5f5f7;
+    --border: #e5e5ea;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #000000;
+      --text: #f5f5f7;
+      --muted: #a1a1a6;
+      --accent: #4da3ff;
+      --card: #1c1c1e;
+      --border: #2c2c2e;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    -webkit-text-size-adjust: 100%;
+  }
+  main {
+    max-width: 680px;
+    margin: 0 auto;
+    padding: 48px 16px 64px;
+  }
+  h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 4px; }
+  h2 { font-size: 1.2rem; margin: 40px 0 12px; }
+  p, li { margin: 0 0 12px; }
+  ul { padding-left: 1.2em; }
+  a { color: var(--accent); }
+  .tagline { color: var(--muted); margin-bottom: 28px; }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 18px 20px;
+  }
+  .card ul { margin: 0; }
+  .card li { margin-bottom: 4px; }
+  details {
+    border-bottom: 1px solid var(--border);
+    padding: 12px 0;
+  }
+  details:first-of-type { border-top: 1px solid var(--border); }
+  summary {
+    cursor: pointer;
+    font-weight: 600;
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  summary::-webkit-details-marker { display: none; }
+  summary::after { content: "+"; color: var(--muted); font-weight: 400; }
+  details[open] summary::after { content: "−"; }
+  details p { margin: 10px 0 0; }
+  .contact a.button {
+    display: inline-block;
+    margin-top: 4px;
+    padding: 10px 18px;
+    border-radius: 10px;
+    background: var(--accent);
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+  }
+  footer {
+    margin-top: 48px;
+    padding-top: 16px;
+    border-top: 1px solid var(--border);
+    color: var(--muted);
+    font-size: 0.9rem;
+  }
+</style>
+</head>
+<body>
+<main>
+  <h1>Dutch–English Dictionary</h1>
+  <p class="tagline">Help and support for the offline Dutch ⇄ English dictionary for iPhone and iPad.</p>
+
+  <div class="card">
+    <ul>
+      <li>113,000+ Dutch–English entries, fully offline</li>
+      <li>Verb conjugations, de/het articles and plurals</li>
+      <li>Example sentences, synonyms and related words</li>
+      <li>Pronunciation, favourites and search history</li>
+    </ul>
+  </div>
+
+  <h2>Frequently asked questions</h2>
+
+  <details>
+    <summary>Do I need an internet connection?</summary>
+    <p>No. The whole dictionary is stored on your device, so it works on a plane, on the train or abroad without any connection.</p>
+  </details>
+
+  <details>
+    <summary>How do I search?</summary>
+    <p>Type the beginning of a word in Dutch <em>or</em> English. Results that start with what you typed appear as you type; Dutch matches are listed first. Type accented letters as they are written in the word (for example <em>é</em> or <em>ë</em>).</p>
+  </details>
+
+  <details>
+    <summary>How do I save a word to Favourites?</summary>
+    <p>Open the word and tap the star at the top right. Tap it again to remove the word. To see all saved words, tap the menu button (☰) next to the search field and choose Favourites.</p>
+  </details>
+
+  <details>
+    <summary>Where is my search history, and how do I clear it?</summary>
+    <p>Tap the menu button (☰) next to the search field and choose History. Words are grouped by day and kept for 6 months. To clear everything, tap the trash button at the top right and confirm.</p>
+  </details>
+
+  <details>
+    <summary>How do I make the text bigger?</summary>
+    <p>While viewing a word, tap the text-size button at the top right. Each tap makes the text of that entry larger.</p>
+  </details>
+
+  <details>
+    <summary>I don't hear any pronunciation.</summary>
+    <p>Check that your device isn't muted and the volume is up. Pronunciation uses Apple's built-in Dutch voice. For a better-sounding voice, go to Settings → Accessibility → Spoken Content → Voices → Dutch and download an enhanced voice.</p>
+  </details>
+
+  <details>
+    <summary>Will I lose my favourites when the app updates?</summary>
+    <p>No. Favourites and history are kept when the dictionary is updated. They are only removed if you delete the app.</p>
+  </details>
+
+  <details>
+    <summary>I found a mistake or a missing word.</summary>
+    <p>Thank you! Please email the word and what's wrong (or what's missing) to the address below. Corrections are included in future updates.</p>
+  </details>
+
+  <details>
+    <summary>Does the app collect my data?</summary>
+    <p>No. There is no account, no analytics and no tracking, and nothing you search for leaves your device. See the <a href="privacy.html">Privacy Policy</a>.</p>
+  </details>
+
+  <h2>Contact</h2>
+  <div class="contact">
+    <p>Questions, problems or suggestions? I usually reply within a few days.</p>
+    <a class="button" href="mailto:CONTACT_EMAIL?subject=Dutch%E2%80%93English%20Dictionary%20support">Email support</a>
+    <p style="margin-top:12px">When reporting a problem, please mention your device model and iOS version.</p>
+  </div>
+
+  <footer>
+    <a href="privacy.html">Privacy Policy</a> · © 2026 Daria Pleshchankova
+  </footer>
+</main>
+</body>
+</html>
